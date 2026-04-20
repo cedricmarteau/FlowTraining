@@ -1,8 +1,7 @@
 import SwiftUI
-import Observation
 
 public struct HomeView: View {
-    @State private var viewModel: HomeViewModel
+    @StateObject private var viewModel: HomeViewModel
 
     public init() {
         struct EmptyReadinessHealthProvider: ReadinessHealthDataProviding {
@@ -16,16 +15,14 @@ public struct HomeView: View {
 
         let engine = ReadinessEngine(healthProvider: EmptyReadinessHealthProvider())
         let vm = HomeViewModel(readinessEngine: engine)
-        _viewModel = State(wrappedValue: vm)
+        _viewModel = StateObject(wrappedValue: vm)
     }
 
     public init(viewModel: HomeViewModel) {
-        _viewModel = State(wrappedValue: viewModel)
+        _viewModel = StateObject(wrappedValue: viewModel)
     }
 
     public var body: some View {
-        @Bindable var viewModel = viewModel
-
         ScrollView {
             VStack(alignment: .leading, spacing: 20) {
                 header
@@ -37,6 +34,19 @@ public struct HomeView: View {
         }
         .task {
             await viewModel.computeReadiness()
+        }
+        .sheet(isPresented: $viewModel.showSessionProposal) {
+            if let session = viewModel.proposedSession {
+                SessionProposalView(
+                    session: session,
+                    onStart: { _ in
+                        viewModel.showSessionProposal = false
+                    },
+                    onRequestAnother: {
+                        _ = viewModel.proposeSession()
+                    }
+                )
+            }
         }
     }
 
@@ -133,7 +143,7 @@ public struct HomeView: View {
 
     private var startButton: some View {
         Button {
-            _ = viewModel.proposeSession()
+            viewModel.proposeSession()
         } label: {
             Label("Démarrer", systemImage: "play.fill")
                 .frame(maxWidth: .infinity)

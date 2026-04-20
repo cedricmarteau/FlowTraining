@@ -1,14 +1,16 @@
 import Foundation
-import Observation
+import Combine
 
 @MainActor
-@Observable
-public final class HomeViewModel {
-    public private(set) var readinessScore: ReadinessScore?
-    public var selectedMood: MoodState?
-    public var energyLevel: Int = 3
+public final class HomeViewModel: ObservableObject {
+    @Published public private(set) var readinessScore: ReadinessScore?
+    @Published public var selectedMood: MoodState?
+    @Published public var energyLevel: Int = 3
 
-    public private(set) var didAdjustEnergy: Bool = false
+    @Published public private(set) var didAdjustEnergy: Bool = false
+
+    @Published public var proposedSession: WorkoutSession?
+    @Published public var showSessionProposal: Bool = false
 
     private let readinessEngine: ReadinessEngine
 
@@ -56,13 +58,16 @@ public final class HomeViewModel {
             intensity = .z3
         }
 
-        return WorkoutSession(
+        let session = WorkoutSession(
             type: .hybrid,
             template: template,
             blocks: [],
             targetDuration: duration,
             intensityZone: intensity
         )
+        proposedSession = session
+        showSessionProposal = true
+        return session
     }
 }
 
