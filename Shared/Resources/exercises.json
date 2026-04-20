@@ -1,0 +1,212 @@
+[
+  {
+    "id": "squats",
+    "name": "Squats",
+    "category": "lower",
+    "intensityRange": ["z3"],
+    "requiresSupport": null
+  },
+  {
+    "id": "fentes_alternees",
+    "name": "Fentes alternées",
+    "category": "lower",
+    "intensityRange": ["z3"],
+    "requiresSupport": null
+  },
+  {
+    "id": "chaise_dos_au_mur",
+    "name": "Chaise (statique dos au mur)",
+    "category": "lower",
+    "intensityRange": ["z2"],
+    "requiresSupport": "wall"
+  },
+  {
+    "id": "fentes_sautees",
+    "name": "Fentes sautées",
+    "category": "lower",
+    "intensityRange": ["z4"],
+    "requiresSupport": null
+  },
+  {
+    "id": "squats_sautes",
+    "name": "Squats sautés",
+    "category": "lower",
+    "intensityRange": ["z4"],
+    "requiresSupport": null
+  },
+  {
+    "id": "pont_fessier",
+    "name": "Pont fessier (glute bridge)",
+    "category": "lower",
+    "intensityRange": ["z2"],
+    "requiresSupport": null
+  },
+  {
+    "id": "step_ups",
+    "name": "Step-ups (sur chaise/marche)",
+    "category": "lower",
+    "intensityRange": ["z3"],
+    "requiresSupport": "step"
+  },
+  {
+    "id": "wall_sit_lateral_walk",
+    "name": "Wall sit lateral walk",
+    "category": "lower",
+    "intensityRange": ["z3"],
+    "requiresSupport": "wall"
+  },
+  {
+    "id": "pompes",
+    "name": "Pompes",
+    "category": "upper",
+    "intensityRange": ["z3"],
+    "requiresSupport": null
+  },
+  {
+    "id": "pompes_genoux",
+    "name": "Pompes genoux",
+    "category": "upper",
+    "intensityRange": ["z2"],
+    "requiresSupport": null
+  },
+  {
+    "id": "pompes_diamant",
+    "name": "Pompes diamant",
+    "category": "upper",
+    "intensityRange": ["z3"],
+    "requiresSupport": null
+  },
+  {
+    "id": "dips_sur_chaise",
+    "name": "Dips sur chaise",
+    "category": "upper",
+    "intensityRange": ["z3"],
+    "requiresSupport": "chair"
+  },
+  {
+    "id": "pike_push_ups",
+    "name": "Pike push-ups",
+    "category": "upper",
+    "intensityRange": ["z3"],
+    "requiresSupport": null
+  },
+  {
+    "id": "planche_sur_les_coudes",
+    "name": "Planche sur les coudes",
+    "category": "core",
+    "intensityRange": ["z2", "z3"],
+    "requiresSupport": null
+  },
+  {
+    "id": "mountain_climber",
+    "name": "Mountain climber",
+    "category": "core",
+    "intensityRange": ["z3"],
+    "requiresSupport": null
+  },
+  {
+    "id": "planche_laterale",
+    "name": "Planche latérale",
+    "category": "core",
+    "intensityRange": ["z2"],
+    "requiresSupport": null
+  },
+  {
+    "id": "crunchs",
+    "name": "Crunchs",
+    "category": "core",
+    "intensityRange": ["z2"],
+    "requiresSupport": null
+  },
+  {
+    "id": "dead_bug",
+    "name": "Dead bug",
+    "category": "core",
+    "intensityRange": ["z2"],
+    "requiresSupport": null
+  },
+  {
+    "id": "russian_twists",
+    "name": "Russian twists",
+    "category": "core",
+    "intensityRange": ["z3"],
+    "requiresSupport": null
+  },
+  {
+    "id": "burpees",
+    "name": "Burpees",
+    "category": "explosive",
+    "intensityRange": ["z4"],
+    "requiresSupport": null
+  },
+  {
+    "id": "jumping_jacks",
+    "name": "Jumping jacks",
+    "category": "explosive",
+    "intensityRange": ["z2", "z3"],
+    "requiresSupport": null
+  },
+  {
+    "id": "sauts_dynamiques",
+    "name": "Sauts dynamiques (squat jumps)",
+    "category": "explosive",
+    "intensityRange": ["z4"],
+    "requiresSupport": null
+  },
+  {
+    "id": "high_knees",
+    "name": "High knees (montées de genoux)",
+    "category": "explosive",
+    "intensityRange": ["z3"],
+    "requiresSupport": null
+  },
+  {
+    "id": "skater_jumps",
+    "name": "Skater jumps (sauts patineurs)",
+    "category": "explosive",
+    "intensityRange": ["z3"],
+    "requiresSupport": null
+  },
+  {
+    "id": "tuck_jumps",
+    "name": "Tuck jumps (sauts groupés)",
+    "category": "explosive",
+    "intensityRange": ["z4"],
+    "requiresSupport": null
+  },
+  {
+    "id": "rotation_hanches",
+    "name": "Rotation hanches",
+    "category": "mobility",
+    "intensityRange": ["z1"],
+    "requiresSupport": null
+  },
+  {
+    "id": "inchworm",
+    "name": "Inchworm (chenille)",
+    "category": "mobility",
+    "intensityRange": ["z1", "z2"],
+    "requiresSupport": null
+  },
+  {
+    "id": "cat_cow",
+    "name": "Cat-cow (chat/vache)",
+    "category": "mobility",
+    "intensityRange": ["z1"],
+    "requiresSupport": null
+  },
+  {
+    "id": "etirement_dynamique_jambes",
+    "name": "Étirement dynamique jambes",
+    "category": "mobility",
+    "intensityRange": ["z1"],
+    "requiresSupport": null
+  },
+  {
+    "id": "shoulder_taps_en_planche",
+    "name": "Shoulder taps en planche",
+    "category": "mobility",
+    "intensityRange": ["z2"],
+    "requiresSupport": null
+  }
+]

@@ -1,0 +1,16 @@
+This is an iOS + watchOS app called Flow Training.
+
+Key rules:
+- Always read docs/PRD.md before writing code.
+- Swift 5.9+, SwiftUI, SwiftData, HealthKit, WorkoutKit.
+- Target: iOS 17+, watchOS 10+.
+- Architecture: MVVM. Shared code in Shared/, iOS-specific 
+  in FlowTraining/, watchOS-specific in FlowTraining Watch App/.
+- Native-first: zero third-party dependencies. No UIKit 
+  bridging unless strictly necessary.
+- Native UI only: SwiftUI standard components and SF Symbols.
+- Use Swift Testing (@Test, #expect) for unit tests, 
+  not XCTestCase.
+- Use French for user-facing strings, English for code 
+  identifiers and comments.
+- When unsure about a spec detail, check docs/PRD.md first.
