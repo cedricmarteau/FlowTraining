@@ -6,6 +6,20 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A320A1C42F96D00000EF4062 /* SessionProposalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A320A1C12F96D00000EF4062 /* SessionProposalView.swift */; };
+		A320A1C52F96D00000EF4062 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A320A1C02F96D00000EF4062 /* HomeView.swift */; };
+		A320A1C62F96D00000EF4062 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A320A1BE2F96D00000EF4062 /* HomeViewModel.swift */; };
+		A320A1C92F96D01E00EF4062 /* ReadinessEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A320A1C72F96D01E00EF4062 /* ReadinessEngineTests.swift */; };
+		A3A06E192F96CF6600432E79 /* exercises.json in Resources */ = {isa = PBXBuildFile; fileRef = A3A06E132F96CF6600432E79 /* exercises.json */; };
+		A3A06E1A2F96CF6600432E79 /* ReadinessEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3A06E162F96CF6600432E79 /* ReadinessEngine.swift */; };
+		A3A06E1B2F96CF6600432E79 /* MoodEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3A06E0F2F96CF6600432E79 /* MoodEntry.swift */; };
+		A3A06E1C2F96CF6600432E79 /* ReadinessScore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3A06E102F96CF6600432E79 /* ReadinessScore.swift */; };
+		A3A06E1D2F96CF6600432E79 /* Exercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3A06E0E2F96CF6600432E79 /* Exercise.swift */; };
+		A3A06E1E2F96CF6600432E79 /* HealthKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3A06E152F96CF6600432E79 /* HealthKitService.swift */; };
+		A3A06E1F2F96CF6600432E79 /* WorkoutSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3A06E112F96CF6600432E79 /* WorkoutSession.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		A32E53AB2F96BA3C005EA29D /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,9 +38,20 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		A320A1BE2F96D00000EF4062 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		A320A1C02F96D00000EF4062 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		A320A1C12F96D00000EF4062 /* SessionProposalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionProposalView.swift; sourceTree = "<group>"; };
+		A320A1C72F96D01E00EF4062 /* ReadinessEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadinessEngineTests.swift; sourceTree = "<group>"; };
 		A32E539B2F96BA39005EA29D /* FlowTraining.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FlowTraining.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A32E53AA2F96BA3C005EA29D /* FlowTrainingTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FlowTrainingTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		A32E53B42F96BA3C005EA29D /* FlowTrainingUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FlowTrainingUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A3A06E0E2F96CF6600432E79 /* Exercise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Exercise.swift; sourceTree = "<group>"; };
+		A3A06E0F2F96CF6600432E79 /* MoodEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoodEntry.swift; sourceTree = "<group>"; };
+		A3A06E102F96CF6600432E79 /* ReadinessScore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadinessScore.swift; sourceTree = "<group>"; };
+		A3A06E112F96CF6600432E79 /* WorkoutSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutSession.swift; sourceTree = "<group>"; };
+		A3A06E132F96CF6600432E79 /* exercises.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = exercises.json; sourceTree = "<group>"; };
+		A3A06E152F96CF6600432E79 /* HealthKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitService.swift; sourceTree = "<group>"; };
+		A3A06E162F96CF6600432E79 /* ReadinessEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadinessEngine.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -72,9 +97,46 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		A320A1BF2F96D00000EF4062 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A320A1BE2F96D00000EF4062 /* HomeViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A320A1C22F96D00000EF4062 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A320A1C02F96D00000EF4062 /* HomeView.swift */,
+				A320A1C12F96D00000EF4062 /* SessionProposalView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A320A1C32F96D00000EF4062 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				A320A1BF2F96D00000EF4062 /* ViewModels */,
+				A320A1C22F96D00000EF4062 /* Views */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+		A320A1C82F96D01E00EF4062 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				A320A1C72F96D01E00EF4062 /* ReadinessEngineTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
 		A32E53922F96BA39005EA29D = {
 			isa = PBXGroup;
 			children = (
+				A320A1C82F96D01E00EF4062 /* Tests */,
+				A320A1C32F96D00000EF4062 /* iOS */,
+				A3A06E182F96CF6600432E79 /* Shared */,
 				A32E539D2F96BA39005EA29D /* FlowTraining */,
 				A32E53AD2F96BA3C005EA29D /* FlowTrainingTests */,
 				A32E53B72F96BA3C005EA29D /* FlowTrainingUITests */,
@@ -90,6 +152,44 @@
 				A32E53B42F96BA3C005EA29D /* FlowTrainingUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		A3A06E122F96CF6600432E79 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A3A06E0E2F96CF6600432E79 /* Exercise.swift */,
+				A3A06E0F2F96CF6600432E79 /* MoodEntry.swift */,
+				A3A06E102F96CF6600432E79 /* ReadinessScore.swift */,
+				A3A06E112F96CF6600432E79 /* WorkoutSession.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A3A06E142F96CF6600432E79 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A3A06E132F96CF6600432E79 /* exercises.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A3A06E172F96CF6600432E79 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A3A06E152F96CF6600432E79 /* HealthKitService.swift */,
+				A3A06E162F96CF6600432E79 /* ReadinessEngine.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A3A06E182F96CF6600432E79 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				A3A06E122F96CF6600432E79 /* Models */,
+				A3A06E142F96CF6600432E79 /* Resources */,
+				A3A06E172F96CF6600432E79 /* Services */,
+			);
+			path = Shared;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -212,6 +312,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A3A06E192F96CF6600432E79 /* exercises.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -236,6 +337,15 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A320A1C42F96D00000EF4062 /* SessionProposalView.swift in Sources */,
+				A320A1C52F96D00000EF4062 /* HomeView.swift in Sources */,
+				A320A1C62F96D00000EF4062 /* HomeViewModel.swift in Sources */,
+				A3A06E1A2F96CF6600432E79 /* ReadinessEngine.swift in Sources */,
+				A3A06E1B2F96CF6600432E79 /* MoodEntry.swift in Sources */,
+				A3A06E1C2F96CF6600432E79 /* ReadinessScore.swift in Sources */,
+				A3A06E1D2F96CF6600432E79 /* Exercise.swift in Sources */,
+				A3A06E1E2F96CF6600432E79 /* HealthKitService.swift in Sources */,
+				A3A06E1F2F96CF6600432E79 /* WorkoutSession.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -243,6 +353,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A320A1C92F96D01E00EF4062 /* ReadinessEngineTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

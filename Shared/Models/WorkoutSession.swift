@@ -47,12 +47,12 @@ public struct PaceRange: Codable, Sendable, Equatable {
     }
 }
 
-public struct WorkoutBlock: Codable, Sendable, Identifiable, Equatable {
+public struct WorkoutBlock: Codable, Sendable, Identifiable {
     public let id: UUID
     public let name: String
     public let kind: BlockKind
     public let duration: TimeInterval
-    public let exercise: Exercise?
+    public let exerciseId: String?
     public let targetPace: PaceRange?
     public let targetHRZone: HRZone?
 
@@ -61,7 +61,7 @@ public struct WorkoutBlock: Codable, Sendable, Identifiable, Equatable {
         name: String,
         kind: BlockKind,
         duration: TimeInterval,
-        exercise: Exercise?,
+        exerciseId: String?,
         targetPace: PaceRange?,
         targetHRZone: HRZone?
     ) {
@@ -69,13 +69,13 @@ public struct WorkoutBlock: Codable, Sendable, Identifiable, Equatable {
         self.name = name
         self.kind = kind
         self.duration = duration
-        self.exercise = exercise
+        self.exerciseId = exerciseId
         self.targetPace = targetPace
         self.targetHRZone = targetHRZone
     }
 }
 
-public struct WorkoutSession: Codable, Sendable, Identifiable, Equatable {
+public struct WorkoutSession: Codable, Sendable, Identifiable {
     public let id: UUID
     public let type: WorkoutType
     public let template: WorkoutTemplate
