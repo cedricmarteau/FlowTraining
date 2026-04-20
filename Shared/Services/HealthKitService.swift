@@ -60,7 +60,7 @@ public final class HealthKitService: HealthKitServiceProtocol {
             HKQuantityType(.heartRate),
         ]
 
-        try await withCheckedThrowingContinuation { continuation in
+        try await withCheckedThrowingContinuation { (continuation: CheckedContinuation<Void, Error>) in
             healthStore.requestAuthorization(toShare: typesToShare, read: typesToRead) { success, error in
                 if let error {
                     continuation.resume(throwing: HealthKitError.queryFailed(error.localizedDescription))
