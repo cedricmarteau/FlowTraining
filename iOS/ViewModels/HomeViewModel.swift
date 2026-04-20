@@ -1,12 +1,14 @@
 import Foundation
+import Observation
 
 @MainActor
-public final class HomeViewModel: ObservableObject {
-    @Published public private(set) var readinessScore: ReadinessScore?
-    @Published public var selectedMood: MoodState?
-    @Published public var energyLevel: Int = 3
+@Observable
+public final class HomeViewModel {
+    public private(set) var readinessScore: ReadinessScore?
+    public var selectedMood: MoodState?
+    public var energyLevel: Int = 3
 
-    @Published public private(set) var didAdjustEnergy: Bool = false
+    public private(set) var didAdjustEnergy: Bool = false
 
     private let readinessEngine: ReadinessEngine
 

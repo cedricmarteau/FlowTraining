@@ -1,13 +1,31 @@
 import SwiftUI
+import Observation
 
 public struct HomeView: View {
-    @StateObject private var viewModel: HomeViewModel
+    @State private var viewModel: HomeViewModel
+
+    public init() {
+        struct EmptyReadinessHealthProvider: ReadinessHealthDataProviding {
+            func hrvLastNight() async throws -> Double? { nil }
+            func sleepLastNightMinutes() async throws -> Double? { nil }
+            func loadLast7Days() async throws -> Double? { nil }
+            func hrvHistoryDays() async throws -> [Double] { [] }
+            func sleepHistoryDays() async throws -> [Double] { [] }
+            func loadHistoryDays() async throws -> [Double] { [] }
+        }
+
+        let engine = ReadinessEngine(healthProvider: EmptyReadinessHealthProvider())
+        let vm = HomeViewModel(readinessEngine: engine)
+        _viewModel = State(wrappedValue: vm)
+    }
 
     public init(viewModel: HomeViewModel) {
-        _viewModel = StateObject(wrappedValue: viewModel)
+        _viewModel = State(wrappedValue: viewModel)
     }
 
     public var body: some View {
+        @Bindable var viewModel = viewModel
+
         ScrollView {
             VStack(alignment: .leading, spacing: 20) {
                 header
