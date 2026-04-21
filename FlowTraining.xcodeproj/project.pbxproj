@@ -7,6 +7,14 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		A31321F02F975309000253A7 /* FlowTraining Watch App Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = A31321D02F975308000253A7 /* FlowTraining Watch App Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A31321FB2F975326000253A7 /* ReadinessEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3A06E162F96CF6600432E79 /* ReadinessEngine.swift */; };
+		A31321FC2F975326000253A7 /* MoodEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3A06E0F2F96CF6600432E79 /* MoodEntry.swift */; };
+		A31321FD2F975326000253A7 /* Exercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3A06E0E2F96CF6600432E79 /* Exercise.swift */; };
+		A31321FE2F975326000253A7 /* WorkoutSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3A06E112F96CF6600432E79 /* WorkoutSession.swift */; };
+		A31321FF2F975326000253A7 /* HealthKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3A06E152F96CF6600432E79 /* HealthKitService.swift */; };
+		A31322002F975326000253A7 /* ReadinessScore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3A06E102F96CF6600432E79 /* ReadinessScore.swift */; };
+		A31322012F975326000253A7 /* exercises.json in Resources */ = {isa = PBXBuildFile; fileRef = A3A06E132F96CF6600432E79 /* exercises.json */; };
 		A320A1C42F96D00000EF4062 /* SessionProposalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A320A1C12F96D00000EF4062 /* SessionProposalView.swift */; };
 		A320A1C52F96D00000EF4062 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A320A1C02F96D00000EF4062 /* HomeView.swift */; };
 		A320A1C62F96D00000EF4062 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A320A1BE2F96D00000EF4062 /* HomeViewModel.swift */; };
@@ -21,6 +29,27 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		A31321DD2F975309000253A7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A32E53932F96BA39005EA29D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A31321CF2F975308000253A7;
+			remoteInfo = "FlowTraining Watch App Watch App";
+		};
+		A31321E72F975309000253A7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A32E53932F96BA39005EA29D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A31321CF2F975308000253A7;
+			remoteInfo = "FlowTraining Watch App Watch App";
+		};
+		A31321EE2F975309000253A7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A32E53932F96BA39005EA29D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A31321CF2F975308000253A7;
+			remoteInfo = "FlowTraining Watch App Watch App";
+		};
 		A32E53AB2F96BA3C005EA29D /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = A32E53932F96BA39005EA29D /* Project object */;
@@ -37,7 +66,24 @@
 		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		A31321F12F975309000253A7 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				A31321F02F975309000253A7 /* FlowTraining Watch App Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		A31321D02F975308000253A7 /* FlowTraining Watch App Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "FlowTraining Watch App Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A31321DC2F975309000253A7 /* FlowTraining Watch App Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "FlowTraining Watch App Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A31321E62F975309000253A7 /* FlowTraining Watch App Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "FlowTraining Watch App Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		A320A1BE2F96D00000EF4062 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
 		A320A1C02F96D00000EF4062 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		A320A1C12F96D00000EF4062 /* SessionProposalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionProposalView.swift; sourceTree = "<group>"; };
@@ -55,6 +101,21 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		A31321D12F975308000253A7 /* FlowTraining Watch App Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "FlowTraining Watch App Watch App";
+			sourceTree = "<group>";
+		};
+		A31321DF2F975309000253A7 /* FlowTraining Watch App Watch AppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "FlowTraining Watch App Watch AppTests";
+			sourceTree = "<group>";
+		};
+		A31321E92F975309000253A7 /* FlowTraining Watch App Watch AppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "FlowTraining Watch App Watch AppUITests";
+			sourceTree = "<group>";
+		};
 		A32E539D2F96BA39005EA29D /* FlowTraining */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = FlowTraining;
@@ -73,6 +134,27 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		A31321CD2F975308000253A7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A31321D92F975309000253A7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A31321E32F975309000253A7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A32E53982F96BA39005EA29D /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -140,6 +222,9 @@
 				A32E539D2F96BA39005EA29D /* FlowTraining */,
 				A32E53AD2F96BA3C005EA29D /* FlowTrainingTests */,
 				A32E53B72F96BA3C005EA29D /* FlowTrainingUITests */,
+				A31321D12F975308000253A7 /* FlowTraining Watch App Watch App */,
+				A31321DF2F975309000253A7 /* FlowTraining Watch App Watch AppTests */,
+				A31321E92F975309000253A7 /* FlowTraining Watch App Watch AppUITests */,
 				A32E539C2F96BA39005EA29D /* Products */,
 			);
 			sourceTree = "<group>";
@@ -150,6 +235,9 @@
 				A32E539B2F96BA39005EA29D /* FlowTraining.app */,
 				A32E53AA2F96BA3C005EA29D /* FlowTrainingTests.xctest */,
 				A32E53B42F96BA3C005EA29D /* FlowTrainingUITests.xctest */,
+				A31321D02F975308000253A7 /* FlowTraining Watch App Watch App.app */,
+				A31321DC2F975309000253A7 /* FlowTraining Watch App Watch AppTests.xctest */,
+				A31321E62F975309000253A7 /* FlowTraining Watch App Watch AppUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -195,6 +283,74 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		A31321CF2F975308000253A7 /* FlowTraining Watch App Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A31321F82F975309000253A7 /* Build configuration list for PBXNativeTarget "FlowTraining Watch App Watch App" */;
+			buildPhases = (
+				A31321CC2F975308000253A7 /* Sources */,
+				A31321CD2F975308000253A7 /* Frameworks */,
+				A31321CE2F975308000253A7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A31321D12F975308000253A7 /* FlowTraining Watch App Watch App */,
+			);
+			name = "FlowTraining Watch App Watch App";
+			packageProductDependencies = (
+			);
+			productName = "FlowTraining Watch App Watch App";
+			productReference = A31321D02F975308000253A7 /* FlowTraining Watch App Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A31321DB2F975309000253A7 /* FlowTraining Watch App Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A31321F92F975309000253A7 /* Build configuration list for PBXNativeTarget "FlowTraining Watch App Watch AppTests" */;
+			buildPhases = (
+				A31321D82F975309000253A7 /* Sources */,
+				A31321D92F975309000253A7 /* Frameworks */,
+				A31321DA2F975309000253A7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A31321DE2F975309000253A7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A31321DF2F975309000253A7 /* FlowTraining Watch App Watch AppTests */,
+			);
+			name = "FlowTraining Watch App Watch AppTests";
+			packageProductDependencies = (
+			);
+			productName = "FlowTraining Watch App Watch AppTests";
+			productReference = A31321DC2F975309000253A7 /* FlowTraining Watch App Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A31321E52F975309000253A7 /* FlowTraining Watch App Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A31321FA2F975309000253A7 /* Build configuration list for PBXNativeTarget "FlowTraining Watch App Watch AppUITests" */;
+			buildPhases = (
+				A31321E22F975309000253A7 /* Sources */,
+				A31321E32F975309000253A7 /* Frameworks */,
+				A31321E42F975309000253A7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A31321E82F975309000253A7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A31321E92F975309000253A7 /* FlowTraining Watch App Watch AppUITests */,
+			);
+			name = "FlowTraining Watch App Watch AppUITests";
+			packageProductDependencies = (
+			);
+			productName = "FlowTraining Watch App Watch AppUITests";
+			productReference = A31321E62F975309000253A7 /* FlowTraining Watch App Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 		A32E539A2F96BA39005EA29D /* FlowTraining */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = A32E53BE2F96BA3C005EA29D /* Build configuration list for PBXNativeTarget "FlowTraining" */;
@@ -202,10 +358,12 @@
 				A32E53972F96BA39005EA29D /* Sources */,
 				A32E53982F96BA39005EA29D /* Frameworks */,
 				A32E53992F96BA39005EA29D /* Resources */,
+				A31321F12F975309000253A7 /* Embed Watch Content */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				A31321EF2F975309000253A7 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				A32E539D2F96BA39005EA29D /* FlowTraining */,
@@ -273,6 +431,17 @@
 				LastSwiftUpdateCheck = 2640;
 				LastUpgradeCheck = 2640;
 				TargetAttributes = {
+					A31321CF2F975308000253A7 = {
+						CreatedOnToolsVersion = 26.4.1;
+					};
+					A31321DB2F975309000253A7 = {
+						CreatedOnToolsVersion = 26.4.1;
+						TestTargetID = A31321CF2F975308000253A7;
+					};
+					A31321E52F975309000253A7 = {
+						CreatedOnToolsVersion = 26.4.1;
+						TestTargetID = A31321CF2F975308000253A7;
+					};
 					A32E539A2F96BA39005EA29D = {
 						CreatedOnToolsVersion = 26.4.1;
 					};
@@ -303,11 +472,36 @@
 				A32E539A2F96BA39005EA29D /* FlowTraining */,
 				A32E53A92F96BA3C005EA29D /* FlowTrainingTests */,
 				A32E53B32F96BA3C005EA29D /* FlowTrainingUITests */,
+				A31321CF2F975308000253A7 /* FlowTraining Watch App Watch App */,
+				A31321DB2F975309000253A7 /* FlowTraining Watch App Watch AppTests */,
+				A31321E52F975309000253A7 /* FlowTraining Watch App Watch AppUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		A31321CE2F975308000253A7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A31322012F975326000253A7 /* exercises.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A31321DA2F975309000253A7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A31321E42F975309000253A7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A32E53992F96BA39005EA29D /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -333,6 +527,33 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		A31321CC2F975308000253A7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A31321FB2F975326000253A7 /* ReadinessEngine.swift in Sources */,
+				A31321FC2F975326000253A7 /* MoodEntry.swift in Sources */,
+				A31321FD2F975326000253A7 /* Exercise.swift in Sources */,
+				A31321FE2F975326000253A7 /* WorkoutSession.swift in Sources */,
+				A31321FF2F975326000253A7 /* HealthKitService.swift in Sources */,
+				A31322002F975326000253A7 /* ReadinessScore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A31321D82F975309000253A7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A31321E22F975309000253A7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A32E53972F96BA39005EA29D /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -367,6 +588,21 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		A31321DE2F975309000253A7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A31321CF2F975308000253A7 /* FlowTraining Watch App Watch App */;
+			targetProxy = A31321DD2F975309000253A7 /* PBXContainerItemProxy */;
+		};
+		A31321E82F975309000253A7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A31321CF2F975308000253A7 /* FlowTraining Watch App Watch App */;
+			targetProxy = A31321E72F975309000253A7 /* PBXContainerItemProxy */;
+		};
+		A31321EF2F975309000253A7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A31321CF2F975308000253A7 /* FlowTraining Watch App Watch App */;
+			targetProxy = A31321EE2F975309000253A7 /* PBXContainerItemProxy */;
+		};
 		A32E53AC2F96BA3C005EA29D /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = A32E539A2F96BA39005EA29D /* FlowTraining */;
@@ -380,6 +616,162 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		A31321F22F975309000253A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8S8V9FRYQP;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "FlowTraining Watch App";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = FlowtrainingCompany.FlowTraining;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = FlowtrainingCompany.FlowTraining.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.4;
+			};
+			name = Debug;
+		};
+		A31321F32F975309000253A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8S8V9FRYQP;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "FlowTraining Watch App";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = FlowtrainingCompany.FlowTraining;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = FlowtrainingCompany.FlowTraining.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.4;
+			};
+			name = Release;
+		};
+		A31321F42F975309000253A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8S8V9FRYQP;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "FlowtrainingCompany.FlowTraining-Watch-App-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FlowTraining Watch App Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FlowTraining Watch App Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 26.4;
+			};
+			name = Debug;
+		};
+		A31321F52F975309000253A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8S8V9FRYQP;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "FlowtrainingCompany.FlowTraining-Watch-App-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FlowTraining Watch App Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FlowTraining Watch App Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 26.4;
+			};
+			name = Release;
+		};
+		A31321F62F975309000253A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8S8V9FRYQP;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "FlowtrainingCompany.FlowTraining-Watch-App-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "FlowTraining Watch App Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 26.4;
+			};
+			name = Debug;
+		};
+		A31321F72F975309000253A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8S8V9FRYQP;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "FlowtrainingCompany.FlowTraining-Watch-App-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "FlowTraining Watch App Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 26.4;
+			};
+			name = Release;
+		};
 		A32E53BC2F96BA3C005EA29D /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -652,6 +1044,33 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		A31321F82F975309000253A7 /* Build configuration list for PBXNativeTarget "FlowTraining Watch App Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A31321F22F975309000253A7 /* Debug */,
+				A31321F32F975309000253A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A31321F92F975309000253A7 /* Build configuration list for PBXNativeTarget "FlowTraining Watch App Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A31321F42F975309000253A7 /* Debug */,
+				A31321F52F975309000253A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A31321FA2F975309000253A7 /* Build configuration list for PBXNativeTarget "FlowTraining Watch App Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A31321F62F975309000253A7 /* Debug */,
+				A31321F72F975309000253A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		A32E53962F96BA39005EA29D /* Build configuration list for PBXProject "FlowTraining" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
